@@ -1,0 +1,19 @@
+行行查响应数据解密定位
+    1.通过关键字搜索: decrypt(
+    2.使用xhr断点: hhc/member/industry/getReportList
+
+    3.使用hook JSON.parse
+            (function () {
+                var _parse = JSON.parse;
+                JSON.parse = function (value) {
+                    debugger;
+                    return _parse(value);
+                }
+            })()
+
+
+
+解密的过程分析:
+    1.用户发请求并成功获取加密的数据响应
+    2.通过js完成数据的解密
+    3.将解密之后的数据转为js对象并渲染到页面上(object json)

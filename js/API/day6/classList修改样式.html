@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    .box{
+        width: 200px;
+        height: 200px;
+        background-color: black;
+    }
+    .active{
+        background-color: pink;
+    }
+</style>
+<body>
+<div class="box active">123</div>
+<script>
+    //获取对象
+    const div = document.querySelector('div')
+    //修改样式 add()添加
+    div.classList.add('active')
+    //remove()   删除样式
+    // div.classList.remove('active')
+    //toggle()    切换  有还是没有，有就删除，没有就加上
+    div.classList.toggle('active')
+</script>
+</body>
+</html>

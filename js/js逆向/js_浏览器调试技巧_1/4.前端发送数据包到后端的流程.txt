@@ -1,0 +1,3 @@
+发送请求一般都会借助jquery完成, 在jquery框架中内置了一个方法(ajax)完成网络请求
+以python为例, 发送网络请求一般会使用requests第三方库, requests第三方库的底层代码其实是urllib3
+所以ajax和python类似, 这个方法的底层代码是XMLHttpRequest

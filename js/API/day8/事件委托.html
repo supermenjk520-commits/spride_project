@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<ul>
+    <li>第1个孩子</li>
+    <li>第2个孩子</li>
+    <li>第3个孩子</li>
+    <li>第4个孩子</li>
+    <li>第5个孩子</li>
+    <p>我不需要变色</p>
+</ul>
+</body>
+<script>
+    //事件委托  获取父级
+    const ul = document.querySelector('ul')
+    //当触发子元素是，会冒泡到父级元素身上，从而触发父元素事件
+    ul.addEventListener('click',function(e){
+        //获取真正触发的事件
+        // console.log(e.target)
+        //tagName 判断元素类型  大写
+        if(e.target.tagName === 'LI'){
+            e.target.style.color = 'red'
+        }
+
+    })
+</script>
+</html>

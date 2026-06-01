@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<style>
+    body{
+        padding-top: 100px;
+        height:3000px
+    }
+    div{
+        overflow:scroll;
+        margin: 100px;
+        width: 200px;
+        height: 200px;
+        border: 1px solid black;
+    }
+</style>
+<body>
+<div>
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+    我里面有很多很多文字~~
+</div>
+<script>
+    //页面滚动事件
+    const div = document.querySelector('div')
+    window.addEventListener('scroll',function(){
+        // console.log(document.documentElement.scrollTop)
+        if(document.documentElement.scrollTop <= 100){
+
+            div.style.display = 'none'
+        }else{
+            div.style.display = 'block'
+        }
+    })
+    // const div = document.querySelector('div')
+    // div.addEventListener('scroll',function(){
+    //     //被卷去的头部
+    //     console.log(div.scrollTop)
+    // })
+
+
+</script>
+</body>
+</html>

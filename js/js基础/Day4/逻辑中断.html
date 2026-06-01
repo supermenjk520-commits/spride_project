@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    //逻辑中断
+    let age = 18
+    console.log(false && age++)// && 一假则假 age++ 不执行
+    console.log(11 || age++) // || 一真则真 age++ 不执行
+    console.log(age)
+    console.log(11 && 22)  // 如果两侧都是真，则返回最后一个真值 22
+    console.log(11 || 22)  // 逻辑或，输出第一个真值 11
+</script>
+</body>
+</html>

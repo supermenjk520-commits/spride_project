@@ -1,0 +1,1 @@
+pip install scrapy==2.6.3 Twisted==22.10.0 urllib3==1.26.18 parsel==1.7.0

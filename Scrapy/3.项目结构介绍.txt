@@ -1,0 +1,6 @@
+子文件夹
+-spiders：存放爬虫文件
+-items：存放数据模型和字段验证
+-pipelines：存放数据处理文件
+-settings：存放项目配置文件
+middlewares：存放中间件文件

@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "big-integer": "^1.6.52",
+    "crypto-js": "^4.2.0",
+    "jsencrypt": "^3.5.4",
+    "node-rsa": "^1.1.1",
+    "sm-crypto": "^0.4.0"
+  }
+}

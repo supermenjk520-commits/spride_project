@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function GetTime(time){
+        let hour = parseInt(time/60/60%24)
+        let minter = parseInt(time/60%60)
+        let scend = parseInt(time%60)
+        hour = hour > 9 ? hour : '0' + hour
+        minter = minter > 9 ? minter : '0' + minter
+        scend = scend > 9 ? scend : '0' + scend
+        // hour = Pd(hour)
+        // minter = Pd(minter)
+        // scend = Pd(scend)
+        document.write(`${time}秒转换为${hour}时${minter}分${scend}秒`)
+    }
+    // function Pd(t){
+    //     if (t < 9){
+    //         return '0'+t
+    //     }else{
+    //         return t
+    //     }
+    // }
+    let t = +prompt('请输入秒数：')
+    GetTime(t)
+</script>
+</body>
+</html>

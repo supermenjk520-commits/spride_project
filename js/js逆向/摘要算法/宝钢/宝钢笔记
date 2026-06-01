@@ -1,0 +1,9 @@
+1.确定目标接口与逆向参数
+    https://cmsauth.baowugroup.com/v1/web/api/content/list?domainId=12
+    x-date
+    x-nonce
+    x-signature
+    x-user
+
+2.搜索关键字定位
+    找到加密位置

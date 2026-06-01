@@ -1,0 +1,23 @@
+1.通过网址发现表单被加密
+    nonceStr
+    timestamp    时间戳
+    queryContent
+    sign
+
+2.通过搜素关键字queryContent定位加密位置
+    关键代码
+    nonceStr: H.uuid(),   uuid是随机字符串，后端验证时使用，可自己生成
+    timestamp: H.timeStamp()   时间戳可以使用 new Date().getTime() 自己生成
+    n.queryContent = i
+    n.sign = o
+
+
+queryContent :
+       i = H.isObject(r.params) ? H.getQueryString(r.params)
+       if (i && (null != r.headers && "1" === r.headers["C-GATEWAY-QUERY-ENCRYPT"] && (n.encryptType === P.ENCRYPT_TYPE.SM4 ? i = ls.sm4.encrypt(i, e.encryptKey) : n.encryptType === P.ENCRYPT_TYPE.AES && (i = us(i, e.encryptKey)),
+sign :
+       o = Zi(o = ls.sm2.signature(a, e.appSignPrivateKey, e.appSignPublicKey, e.appId))
+
+3.解密响应数据
+    关键代码
+    [4, oo(r, t.securityGateway)]

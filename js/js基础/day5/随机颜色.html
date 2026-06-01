@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let arr = ['0','1','2','3','4','5','6','7','8','9','a','b','c','d','e','f']
+    function getColor(flag = true){
+        if(flag === true){
+            let str = '#'
+            for(let i = 1;i <= 6;i++){
+                let randomf = parseInt(Math.random()*(arr.length))
+                str += arr[randomf]
+            }
+            return str
+        }else{
+            let r = parseInt(Math.random()*256)
+            let g = parseInt(Math.random()*256)
+            let b = parseInt(Math.random()*256)
+            return `rgb(${r},${g},${b})`
+        }
+    }
+    console.log(getColor(true))
+    console.log(getColor(false))
+</script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<!--<input type="text" value="电脑">-->
+<input type="checkbox" name="" id="" checked>  <!--选择框-->
+<button>点击</button>
+<script>
+    //获取Input对象
+    const input = document.querySelector('input')
+    // console.log(input.innerHTML)   //获取不到Input内容
+    // console.log(input.value)       //只能获取到value的值
+    //设置value的值
+    // input.value = 'python'
+    // input.type = 'password'
+    input.checked = true  // 勾选 false不选
+    //获取
+    const button = document.querySelector('button')
+    button.disabled = true  //默认false可点击  true不可点击
+
+</script>
+</body>
+</html>

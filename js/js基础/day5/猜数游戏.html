@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let random = parseInt(Math.random()*11)
+    // while(true){
+    //     let num = +prompt('请输入您猜的数字：')
+    //     if(num === random){
+    //     alert('恭喜你猜对了！')
+    //     break
+    // }else if(num > random){
+    //     alert('猜大了！')
+    // }else{
+    //     alert('猜小了！')
+    // }
+    // }
+    //设置次数
+    let flag = 3
+    for(let i = 1;i <= 3;i++){
+        let num = +prompt('请输入0~10之间的数字：')
+        if(num > random){
+            alert('猜大了！')
+        }else if(num < random){
+            alert('猜小了！')
+        }else{
+            flag = false
+            alert('恭喜你,猜对了！')
+        }
+    }
+    if (flag){
+        alert('次数用完了!')
+    }
+
+</script>
+</body>
+</html>

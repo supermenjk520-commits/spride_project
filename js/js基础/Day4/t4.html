@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    //求两个数中的最大值
+    function GetMax(a,b){
+        let max = a > b ? a : b
+        return max
+    }
+    // document.write(GetMax(1,2))
+    //求数组中的最大值
+    function GetArrMax(arr = []){
+        let max = arr[0]
+        for(let i = 0;i < arr.length;i++){
+            if(max < arr[i]){
+                max = arr[i]
+            }
+        }
+        return max
+    }
+    document.write(GetArrMax([4,5,56,4,45,454,45]))
+</script>
+</body>
+</html>

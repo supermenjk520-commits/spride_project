@@ -1,0 +1,11 @@
+1.确定目标接口与逆向参数
+    https://www.qcc.com/api/search/searchMulti
+    x-pid
+    奇怪表头：3501dec9e3ec7404295c
+
+2.通过搜索关键字查找加密位置
+    通过分析
+    i = (0,o.default)(t, e.data)  奇怪标头
+    u = (0,r.default)(t, e.data, (0,s.default)()); value
+
+    x-pid : window.pid window中没有pid属性所以是赋值的在js文件后文档中查找

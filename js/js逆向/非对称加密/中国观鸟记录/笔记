@@ -1,0 +1,19 @@
+1.通过观察这是一个全加密的网址
+    请求头:sign
+    载荷
+    响应数据
+
+sign : 通过搜索定位sign加密位置
+    var timestamp = Date.parse(new Date);  //获取时间戳
+    var requestId = getUuid();  //获取ID
+    var data = JSON.stringify(sort_ASCII(dataTojson(options.data || "{}")));
+    var sign = MD5(data + requestId + timestamp); //观察代码发现通过MD5加密得到sign
+
+载荷：
+    var paramPublicKey = "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCvxXa98E1uWXnBzXkS2yHUfnBM6n3PCwLdfIox03T91joBvjtoDqiQ5x3tTOfpHs3LtiqMMEafls6b0YWtgB1dse1W5m+FpeusVkCOkQxB4SZDH6tuerIknnmB/Hsq5wgEkIvO5Pff9biig6AyoAkdWpSek/1/B7zYIepYY0lxKQIDAQAB";
+    var encrypt = new JSEncrypt;
+    encrypt.setPublicKey(paramPublicKey); //设置公钥
+    options.data = encrypt.encryptLong(data);//加密位置
+    RSAKey.prototype.encryptLong = function(text) //观察发现通过RSA加密
+
+响应数据：通过搜索decrypt(  通过调用堆栈定位到前一个栈，加密位置

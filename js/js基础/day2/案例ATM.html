@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    //初始化资金
+    let total = 100
+    while(true){
+        let num = +prompt(`
+        请输入您要执行的操作：
+            1.存钱
+            2.取钱
+            3.查看余额
+            4.退出
+        `)
+        if (num === '4'){
+            break
+        }
+        switch(num){
+        case 1:
+            let n1 = +prompt('请输入您要存储的数额：')
+            total = n1 + total
+            break
+        case 2:
+            let n2 = +prompt('请输入您要取钱的数额：')
+            if (n2 > total){
+                alert('余额不足！')
+            }else{
+                total = total - n2
+                alert(`您的取了${n2}元！`)
+            }
+            break
+        case 3:
+            alert(`您的余额为${total}`)
+            break
+    }
+    }
+
+</script>
+</body>
+</html>
