@@ -1,15 +1,10 @@
 
 
-n = int(input())
 
-str_list = ['Z','A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z']
-ans = ''
-
-while n:
-  ans = str_list[n%26] + ans
-  if n % 26:
-    n //= 26
-  else:
-    n = n // 26 - 1
-
-print(ans)
+def bin_2(n):
+    res = ''
+    while n > 0:
+        res = str(n % 2) +res
+        n = n // 2
+    return res
+print(bin_2(10))
